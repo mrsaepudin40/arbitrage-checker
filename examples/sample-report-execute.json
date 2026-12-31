@@ -1,0 +1,27 @@
+{
+  "breakeven_sell_price": 100.4004,
+  "buy_venue": "VenueA",
+  "components": {
+    "liquidity_and_exit": 20,
+    "net_edge_after_costs": 35,
+    "sizing_and_readiness": 20,
+    "transfer_and_timing_risk": 20
+  },
+  "cost_share_of_gross_pct": 13.4333,
+  "expected_adverse_move_pct_in_transit": 0.144338,
+  "gross_profit_usd": 30.0,
+  "gross_spread_pct": 3.0,
+  "hard_blockers": [],
+  "net_profit_pct_of_capital": 2.597,
+  "net_profit_usd": 25.97,
+  "notes": [],
+  "pair": "TOKEN/USDT",
+  "portfolio_share_pct": 10.0,
+  "pre_funded_both_sides": false,
+  "risk_adjusted_net_pct": 2.452662,
+  "score": 95,
+  "sell_liquidity_coverage_x": 19.4175,
+  "sell_venue": "VenueB",
+  "total_costs_usd": 4.03,
+  "verdict": "EXECUTE"
+}

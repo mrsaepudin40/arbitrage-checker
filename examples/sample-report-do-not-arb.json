@@ -1,0 +1,40 @@
+{
+  "breakeven_sell_price": 101.354062,
+  "buy_venue": "VenueA",
+  "components": {
+    "liquidity_and_exit": 0,
+    "net_edge_after_costs": 0,
+    "sizing_and_readiness": 0,
+    "transfer_and_timing_risk": 0
+  },
+  "cost_share_of_gross_pct": 337.8,
+  "expected_adverse_move_pct_in_transit": 3.794733,
+  "gross_profit_usd": 24.0,
+  "gross_spread_pct": 0.4,
+  "hard_blockers": [
+    "net profit is zero or negative after fees, slippage and transfer cost",
+    "withdrawals are closed or unverified on the buy venue and inventory is not pre-funded \u2014 the asset cannot reach the sell venue",
+    "same asset/network on both venues is not verified \u2014 a wrong-network transfer can lose the whole amount",
+    "sell-side liquidity near the quoted price is below the trade value \u2014 the exit cannot fill at that price",
+    "capital committed is over 50% of the portfolio for a single arbitrage"
+  ],
+  "net_profit_pct_of_capital": -0.9512,
+  "net_profit_usd": -57.07,
+  "notes": [
+    "the spread does not survive its own costs",
+    "transfer takes over four hours \u2014 this is a directional bet, not an arbitrage",
+    "expected adverse move in transit exceeds the net edge",
+    "sell-side depth does not cover the trade \u2014 see hard blockers",
+    "withdrawal status on the buy venue is closed or unverified",
+    "asset/network match between venues is unverified"
+  ],
+  "pair": "TOKEN/USDT",
+  "portfolio_share_pct": 60.0,
+  "pre_funded_both_sides": false,
+  "risk_adjusted_net_pct": -4.745933,
+  "score": 0,
+  "sell_liquidity_coverage_x": 0.498,
+  "sell_venue": "VenueB",
+  "total_costs_usd": 81.07,
+  "verdict": "DO NOT ARB"
+}

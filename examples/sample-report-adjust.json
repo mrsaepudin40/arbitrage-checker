@@ -1,0 +1,30 @@
+{
+  "breakeven_sell_price": 100.500501,
+  "buy_venue": "VenueA",
+  "components": {
+    "liquidity_and_exit": 12,
+    "net_edge_after_costs": 26,
+    "sizing_and_readiness": 17,
+    "transfer_and_timing_risk": 6
+  },
+  "cost_share_of_gross_pct": 31.35,
+  "expected_adverse_move_pct_in_transit": 0.979796,
+  "gross_profit_usd": 32.0,
+  "gross_spread_pct": 1.6,
+  "hard_blockers": [],
+  "net_profit_pct_of_capital": 1.0984,
+  "net_profit_usd": 21.97,
+  "notes": [
+    "transfer takes hours \u2014 the spread can close before the asset arrives",
+    "expected adverse move in transit nearly equals the whole net edge"
+  ],
+  "pair": "TOKEN/USDT",
+  "portfolio_share_pct": 25.0,
+  "pre_funded_both_sides": false,
+  "risk_adjusted_net_pct": 0.118604,
+  "score": 61,
+  "sell_liquidity_coverage_x": 2.4606,
+  "sell_venue": "VenueB",
+  "total_costs_usd": 10.03,
+  "verdict": "ADJUST FIRST"
+}
